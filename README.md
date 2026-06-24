@@ -1,32 +1,198 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# ExpenseWise 💰
 
-Currently, two official plugins are available:
+**Smart Expense Analytics Dashboard**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ExpenseWise is a modern personal finance management application built with React and TypeScript. It helps users track income, expenses, budgets, savings goals, and spending habits through interactive dashboards and financial analytics.
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Dashboard Overview
 
-## Expanding the Oxlint configuration
+* Total Income
+* Total Expenses
+* Current Balance
+* Savings Rate
+* Financial Health Score
+* Quick Financial Insights
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+### Transaction Management
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+* Add Income & Expenses
+* Edit Transactions
+* Delete Transactions
+* Search Transactions
+* Filter by Category, Date, and Type
+
+### Analytics & Visualization
+
+* Category-wise Expense Breakdown
+* Monthly Spending Trends
+* Income vs Expense Comparison
+* Top Spending Categories
+* Interactive Charts
+
+### Budget Planning
+
+* Set Category Budgets
+* Budget Progress Tracking
+* Overspending Alerts
+* Budget Status Indicators
+
+### Financial Goals
+
+* Create Savings Goals
+* Track Progress
+* Goal Completion Status
+* Target Date Management
+
+### Smart Insights
+
+* Spending Pattern Analysis
+* Budget Recommendations
+* Monthly Financial Summary
+* Savings Improvement Suggestions
+
+### Gamification
+
+* Monthly Savings Challenges
+* Achievement Badges
+* Goal Completion Celebrations
+
+### Additional Features
+
+* Dark / Light Mode
+* Calendar Expense Heatmap
+* Local Storage Persistence
+* Export Reports (CSV/PDF)
+* Responsive Design
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* React
+* TypeScript
+* Vite
+
+### Styling
+
+* Tailwind CSS
+* ShadCN UI
+
+### State Management
+
+* Zustand
+
+### Forms
+
+* React Hook Form
+
+### Data Visualization
+
+* Recharts
+
+### Icons
+
+* Lucide React
+
+### Utilities
+
+* Canvas Confetti
+* Local Storage API
+
+---
+
+## 📊 Financial Health Score
+
+ExpenseWise calculates a Financial Health Score based on:
+
+* Savings Rate
+* Expense Ratio
+* Budget Adherence
+
+### Score Levels
+
+| Score    | Status            |
+| -------- | ----------------- |
+| 95 - 100 | Financial Master  |
+| 80 - 94  | Excellent         |
+| 60 - 79  | Healthy           |
+| 40 - 59  | Needs Improvement |
+| 0 - 39   | Critical          |
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+├── components/
+├── views/
+│   ├── Dashboard/
+│   ├── Transactions/
+│   ├── Analytics/
+│   ├── Budgets/
+│   ├── Goals/
+│   ├── Insights/
+│   ├── Reports/
+│   └── Settings/
+├── store/
+├── hooks/
+├── utils/
+├── types/
+└── assets/
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+---
+
+## ⚙️ Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/your-username/expensewise.git
+```
+
+### Navigate to Project
+
+```bash
+cd expensewise
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Start Development Server
+
+```bash
+npm run dev
+```
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## 🎯 Future Enhancements
+
+* User Authentication
+* Cloud Data Synchronization
+* AI-Powered Financial Advisor
+* Bank API Integration
+* Mobile Application
+* Multi-user Support
+
+---
+
+## 📸 Screenshots
+
+
